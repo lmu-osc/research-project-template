@@ -20,22 +20,26 @@ To begin a new project using this template, follow these steps:
 
     If you followed the OSC tutorials, see [this guide](https://lmu-osc.github.io/Collaborative-RStudio-GitHub/clone.html) for cloning via SSH within RStudio.
 
-    As a general steo, you can clone the repository using either SSH or HTTPS in the command line as follows (please use one of the following methods):
+    Alternatively, you can clone the repository from the command line. Open a terminal (for example, the "Terminal" tab in RStudio, Terminal on macOS/Linux, or Git Bash on Windows) and run **one** of the following commands:
 
-    - **Using SSH**:
+    - **Using SSH** (recommended, as taught in the OSC tutorials):
         ```bash
         git clone git@github.com:your-username/your-new-repository-name.git
         ```
 
-    OR
-    
-    - **Using HTTPS**:
+    - **Using HTTPS** (use this if SSH connections are blocked on your network):
         ```bash
         git clone https://github.com/your-username/your-new-repository-name.git
         ```
 
-    > **Note:**   `cd` is a command-line instruction used to change the current working directory, equivalent to double-clicking the folder in a file explorer.
-    
+    Then move into the newly created project folder:
+
+    ```bash
+    cd your-new-repository-name
+    ```
+
+    > **Note:** `cd` ("change directory") is a command-line instruction that moves you into a folder, equivalent to double-clicking the folder in a file explorer.
+
 
 3. Customize the README and adapt the directory structure to fit your project's needs:
 
