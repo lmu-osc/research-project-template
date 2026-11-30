@@ -18,7 +18,7 @@ To begin a new project using this template, follow these steps:
 
 2. Clone your new repository:
 
-    If you followed the OSC tutorials, see [this guide](https://lmu-osc.github.io/Collaborative-RStudio-GitHub/clone.html) for cloning via SSH within RStudio.
+    If you followed the OSC tutorials, see [this guide](https://lmu-osc.github.io/Collaborative-RStudio-GitHub/clone/) for cloning via SSH within RStudio.
 
     Alternatively, you can clone the repository from the command line. Open a terminal (for example, the "Terminal" tab in RStudio, Terminal on macOS/Linux, or Git Bash on Windows) and run **one** of the following commands:
 
