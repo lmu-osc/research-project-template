@@ -45,7 +45,7 @@ To begin a new project using this template, follow these steps:
 
     - Update this top-level README.md with a concise project title, description, and any initial setup instructions specific to your project.
     - Populate the `README.md` files within each subdirectory with relevant details as your project progresses. You can find a detailed guide on how to write a markdown file [here](https://www.markdownguide.org/basic-syntax/). 
-    - Delete the example scripts and files from the template, such as `01_data/raw/example_data.csv`, `'02_analysis/01_data_cleaning.R`, etc., and replace them with your own data and scripts, as needed.
+    - Add your own data and scripts to the relevant folders. It helps to number your analysis scripts in the order they should be run, for example `01_data_cleaning.R`, `02_exploratory_analysis.py` and `03_modeling.R`.
 
 ## Directory Structure
 
@@ -59,9 +59,6 @@ Below is an overview of the repository layout:
 │   ├── processed/          # Cleaned/transformed data (outputs from scripts)
 │   └── README.md           # Data sources, descriptions, processing steps
 ├── 02_analysis/            # Analysis scripts and utilities
-│   ├── 01_data_cleaning.R  # Example: data cleaning script (R)
-│   ├── 02_exploratory_analysis.py # Example: exploratory analysis (Python)
-│   ├── 03_modeling.R       # Example: modeling script (R)
 │   ├── utils/              # Reusable functions or modules
 │   └── README.md           # Analysis workflow and script purposes
 ├── 03_manuscript/          # Manuscript drafts, figures, documents
