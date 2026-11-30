@@ -80,3 +80,11 @@ Below is an overview of the repository layout:
 
 - **Large Files**:  
     - Avoid committing very large files directly to Git. Use [Git LFS](https://git-lfs.github.com/), [git-annex](https://git-annex.branchable.com/), or research-specific tools such as [DataLad](https://www.datalad.org/) for managing large datasets or files, if appropriate for your workflow.
+
+## Further Resources
+
+This template is one way to organize a research project. Use it as a starting point and adapt it to your needs, or have a look at these similar project templates:
+
+- [Tonic Research Project Template](https://github.com/tonic-team/Tonic-Research-Project-Template)
+- [Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/)
+- [TIER Protocol 4.0](https://www.projecttier.org/tier-protocol/protocol-4-0/)
