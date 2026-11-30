@@ -97,6 +97,13 @@ Below is an overview of the repository layout:
 - **Large Files**:  
     - Avoid committing very large files directly to Git. Use [Git LFS](https://git-lfs.github.com/), [git-annex](https://git-annex.branchable.com/), or research-specific tools such as [DataLad](https://www.datalad.org/) for managing large datasets or files, if appropriate for your workflow.
 
+## README Examples
+
+You can find README templates and examples in the following OSC tutorials:
+
+- [Make a README](https://lmu-osc.github.io/code-publishing/make-readme.html) (Code Publishing tutorial)
+- [Principles of Data Documentation](https://lmu-osc.github.io/FAIR-Data-Management/documentation.html) (FAIR Data Management tutorial), with [filled-in examples](https://github.com/lmu-osc/FAIR-Data-Management/tree/main/readme-templates)
+
 ## Further Resources
 
 This template is one way to organize a research project. Use it as a starting point and adapt it to your needs, or have a look at these similar project templates:
