@@ -92,6 +92,7 @@ Below is an overview of the repository layout:
     - Use environment variables or secrets management tools
     - Create template files (e.g., `.env.example`) showing required variable names
     - For sensitive datasets, document access procedures rather than including the data
+    - If you need version control for sensitive data during the project, work in a private repository on an institutional server (e.g., LMU GitLab). When you are ready to publish, create a fresh repository without the sensitive data or its history, push it to GitHub, and archive it on Zenodo. Removing a file in a later commit does not remove it from the Git history.
 
 - **Large Files**:  
     - Avoid committing very large files directly to Git. Use [Git LFS](https://git-lfs.github.com/), [git-annex](https://git-annex.branchable.com/), or research-specific tools such as [DataLad](https://www.datalad.org/) for managing large datasets or files, if appropriate for your workflow.
