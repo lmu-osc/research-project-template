@@ -67,9 +67,20 @@ Below is an overview of the repository layout:
 │   └── README.md           # Summarize presentations (title, date, format)
 ├── 05_misc/                # Supplementary files (proposals, notes, etc.)
 │   └── README.md           # Describe contents
+├── _quarto.yml             # Makes this folder a Quarto project
 └── README.md               # Project overview and setup instructions
 ```
 
+## Quarto Project
+
+This template is set up as a [Quarto](https://quarto.org/) project through the `_quarto.yml` file in the top-level folder. After creating your repository, open `_quarto.yml` and replace the placeholder title `"My Research Project"` with your project's name.
+
+Being a Quarto project means:
+
+- RStudio recognizes the folder as a Quarto project. You can render all Quarto documents (`.qmd`) in it at once with **Render Project** in the *Build* tab, or by running `quarto render` in the terminal.
+- You can run `quarto use binder` in the terminal to add the files needed to recreate your computational environment, so others can run your code later. See the [code publishing tutorial](https://lmu-osc.github.io/code-publishing/) for a step-by-step guide.
+
+If you do not use Quarto, you can delete `_quarto.yml`.
 
 ## Good Practices
 
